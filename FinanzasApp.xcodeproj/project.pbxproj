@@ -1,0 +1,686 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6E217FDB2EE8A86400532462 /* Categorias.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E217FDA2EE8A86400532462 /* Categorias.swift */; };
+		6E217FDF2EE8A8DB00532462 /* CategoriaFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E217FDE2EE8A8DB00532462 /* CategoriaFormView.swift */; };
+		6E217FE12EE8A91C00532462 /* CategoriaListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E217FE02EE8A91C00532462 /* CategoriaListView.swift */; };
+		6E217FE32EE8C2DA00532462 /* ConsejosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E217FE22EE8C2DA00532462 /* ConsejosView.swift */; };
+		6E5E7C6D2EE86A6200D4DC1F /* TransaccionesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E5E7C6C2EE86A6200D4DC1F /* TransaccionesListView.swift */; };
+		6E5E7C6F2EE8720400D4DC1F /* Transacciones.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E5E7C6E2EE8720400D4DC1F /* Transacciones.swift */; };
+		6E5E7C712EE8727D00D4DC1F /* TransaccionesFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E5E7C702EE8727D00D4DC1F /* TransaccionesFormView.swift */; };
+		6ECA9EDF2EE77FBA0082494F /* Api.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EDE2EE77FBA0082494F /* Api.swift */; };
+		6ECA9EE12EE7B2490082494F /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EE02EE7B2490082494F /* User.swift */; };
+		6ECA9EE32EE7B2A80082494F /* Categoria.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EE22EE7B2A80082494F /* Categoria.swift */; };
+		6ECA9EE52EE7B2EE0082494F /* Transaccion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EE42EE7B2EE0082494F /* Transaccion.swift */; };
+		6ECA9EE72EE7B3700082494F /* Configuracion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EE62EE7B3700082494F /* Configuracion.swift */; };
+		6ECA9EE92EE7B3A80082494F /* Resumen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EE82EE7B3A80082494F /* Resumen.swift */; };
+		6ECA9EEB2EE7B49A0082494F /* Consejo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EEA2EE7B49A0082494F /* Consejo.swift */; };
+		6ECA9EED2EE7B7E10082494F /* Client.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EEC2EE7B7E10082494F /* Client.swift */; };
+		6ECA9EEF2EE7CAF10082494F /* Auth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EEE2EE7CAF10082494F /* Auth.swift */; };
+		6ECA9EF12EE7CCEE0082494F /* Login.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EF02EE7CCEE0082494F /* Login.swift */; };
+		6ECA9EF32EE7E4F40082494F /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EF22EE7E4F40082494F /* Dashboard.swift */; };
+		6ECA9EF72EE7EEED0082494F /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECA9EF62EE7EEED0082494F /* DashboardView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6ECA9EBE2EE77F190082494F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6ECA9EA82EE77F160082494F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6ECA9EAF2EE77F160082494F;
+			remoteInfo = FinanzasApp;
+		};
+		6ECA9EC82EE77F190082494F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6ECA9EA82EE77F160082494F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6ECA9EAF2EE77F160082494F;
+			remoteInfo = FinanzasApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6E217FDA2EE8A86400532462 /* Categorias.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Categorias.swift; sourceTree = "<group>"; };
+		6E217FDE2EE8A8DB00532462 /* CategoriaFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriaFormView.swift; sourceTree = "<group>"; };
+		6E217FE02EE8A91C00532462 /* CategoriaListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriaListView.swift; sourceTree = "<group>"; };
+		6E217FE22EE8C2DA00532462 /* ConsejosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConsejosView.swift; sourceTree = "<group>"; };
+		6E5E7C6C2EE86A6200D4DC1F /* TransaccionesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransaccionesListView.swift; sourceTree = "<group>"; };
+		6E5E7C6E2EE8720400D4DC1F /* Transacciones.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transacciones.swift; sourceTree = "<group>"; };
+		6E5E7C702EE8727D00D4DC1F /* TransaccionesFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransaccionesFormView.swift; sourceTree = "<group>"; };
+		6ECA9EB02EE77F160082494F /* FinanzasApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FinanzasApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6ECA9EBD2EE77F190082494F /* FinanzasAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinanzasAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6ECA9EC72EE77F190082494F /* FinanzasAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinanzasAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6ECA9EDE2EE77FBA0082494F /* Api.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Api.swift; sourceTree = "<group>"; };
+		6ECA9EE02EE7B2490082494F /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		6ECA9EE22EE7B2A80082494F /* Categoria.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Categoria.swift; sourceTree = "<group>"; };
+		6ECA9EE42EE7B2EE0082494F /* Transaccion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaccion.swift; sourceTree = "<group>"; };
+		6ECA9EE62EE7B3700082494F /* Configuracion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Configuracion.swift; sourceTree = "<group>"; };
+		6ECA9EE82EE7B3A80082494F /* Resumen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Resumen.swift; sourceTree = "<group>"; };
+		6ECA9EEA2EE7B49A0082494F /* Consejo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Consejo.swift; sourceTree = "<group>"; };
+		6ECA9EEC2EE7B7E10082494F /* Client.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Client.swift; sourceTree = "<group>"; };
+		6ECA9EEE2EE7CAF10082494F /* Auth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Auth.swift; sourceTree = "<group>"; };
+		6ECA9EF02EE7CCEE0082494F /* Login.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Login.swift; sourceTree = "<group>"; };
+		6ECA9EF22EE7E4F40082494F /* Dashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard.swift; sourceTree = "<group>"; };
+		6ECA9EF62EE7EEED0082494F /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6ECA9EB22EE77F160082494F /* FinanzasApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FinanzasApp;
+			sourceTree = "<group>";
+		};
+		6ECA9EC02EE77F190082494F /* FinanzasAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FinanzasAppTests;
+			sourceTree = "<group>";
+		};
+		6ECA9ECA2EE77F190082494F /* FinanzasAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FinanzasAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6ECA9EAD2EE77F160082494F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ECA9EBA2EE77F190082494F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ECA9EC42EE77F190082494F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6ECA9EA72EE77F160082494F = {
+			isa = PBXGroup;
+			children = (
+				6ECA9EDD2EE77F8C0082494F /* ViewModels */,
+				6ECA9EDC2EE77F7E0082494F /* Views */,
+				6ECA9EDB2EE77F730082494F /* Models */,
+				6ECA9EDA2EE77F560082494F /* Service */,
+				6ECA9EB22EE77F160082494F /* FinanzasApp */,
+				6ECA9EC02EE77F190082494F /* FinanzasAppTests */,
+				6ECA9ECA2EE77F190082494F /* FinanzasAppUITests */,
+				6ECA9EB12EE77F160082494F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6ECA9EB12EE77F160082494F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6ECA9EB02EE77F160082494F /* FinanzasApp.app */,
+				6ECA9EBD2EE77F190082494F /* FinanzasAppTests.xctest */,
+				6ECA9EC72EE77F190082494F /* FinanzasAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6ECA9EDA2EE77F560082494F /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				6ECA9EDE2EE77FBA0082494F /* Api.swift */,
+				6ECA9EEC2EE7B7E10082494F /* Client.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		6ECA9EDB2EE77F730082494F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6ECA9EE02EE7B2490082494F /* User.swift */,
+				6ECA9EE22EE7B2A80082494F /* Categoria.swift */,
+				6ECA9EE42EE7B2EE0082494F /* Transaccion.swift */,
+				6ECA9EE62EE7B3700082494F /* Configuracion.swift */,
+				6ECA9EE82EE7B3A80082494F /* Resumen.swift */,
+				6ECA9EEA2EE7B49A0082494F /* Consejo.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6ECA9EDC2EE77F7E0082494F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6ECA9EF02EE7CCEE0082494F /* Login.swift */,
+				6ECA9EF62EE7EEED0082494F /* DashboardView.swift */,
+				6E5E7C6C2EE86A6200D4DC1F /* TransaccionesListView.swift */,
+				6E5E7C702EE8727D00D4DC1F /* TransaccionesFormView.swift */,
+				6E217FDE2EE8A8DB00532462 /* CategoriaFormView.swift */,
+				6E217FE02EE8A91C00532462 /* CategoriaListView.swift */,
+				6E217FE22EE8C2DA00532462 /* ConsejosView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6ECA9EDD2EE77F8C0082494F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6ECA9EEE2EE7CAF10082494F /* Auth.swift */,
+				6ECA9EF22EE7E4F40082494F /* Dashboard.swift */,
+				6E5E7C6E2EE8720400D4DC1F /* Transacciones.swift */,
+				6E217FDA2EE8A86400532462 /* Categorias.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6ECA9EAF2EE77F160082494F /* FinanzasApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6ECA9ED12EE77F190082494F /* Build configuration list for PBXNativeTarget "FinanzasApp" */;
+			buildPhases = (
+				6ECA9EAC2EE77F160082494F /* Sources */,
+				6ECA9EAD2EE77F160082494F /* Frameworks */,
+				6ECA9EAE2EE77F160082494F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6ECA9EB22EE77F160082494F /* FinanzasApp */,
+			);
+			name = FinanzasApp;
+			packageProductDependencies = (
+			);
+			productName = FinanzasApp;
+			productReference = 6ECA9EB02EE77F160082494F /* FinanzasApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6ECA9EBC2EE77F190082494F /* FinanzasAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6ECA9ED42EE77F190082494F /* Build configuration list for PBXNativeTarget "FinanzasAppTests" */;
+			buildPhases = (
+				6ECA9EB92EE77F190082494F /* Sources */,
+				6ECA9EBA2EE77F190082494F /* Frameworks */,
+				6ECA9EBB2EE77F190082494F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6ECA9EBF2EE77F190082494F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6ECA9EC02EE77F190082494F /* FinanzasAppTests */,
+			);
+			name = FinanzasAppTests;
+			packageProductDependencies = (
+			);
+			productName = FinanzasAppTests;
+			productReference = 6ECA9EBD2EE77F190082494F /* FinanzasAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6ECA9EC62EE77F190082494F /* FinanzasAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6ECA9ED72EE77F190082494F /* Build configuration list for PBXNativeTarget "FinanzasAppUITests" */;
+			buildPhases = (
+				6ECA9EC32EE77F190082494F /* Sources */,
+				6ECA9EC42EE77F190082494F /* Frameworks */,
+				6ECA9EC52EE77F190082494F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6ECA9EC92EE77F190082494F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6ECA9ECA2EE77F190082494F /* FinanzasAppUITests */,
+			);
+			name = FinanzasAppUITests;
+			packageProductDependencies = (
+			);
+			productName = FinanzasAppUITests;
+			productReference = 6ECA9EC72EE77F190082494F /* FinanzasAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6ECA9EA82EE77F160082494F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					6ECA9EAF2EE77F160082494F = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					6ECA9EBC2EE77F190082494F = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 6ECA9EAF2EE77F160082494F;
+					};
+					6ECA9EC62EE77F190082494F = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 6ECA9EAF2EE77F160082494F;
+					};
+				};
+			};
+			buildConfigurationList = 6ECA9EAB2EE77F160082494F /* Build configuration list for PBXProject "FinanzasApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6ECA9EA72EE77F160082494F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6ECA9EB12EE77F160082494F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6ECA9EAF2EE77F160082494F /* FinanzasApp */,
+				6ECA9EBC2EE77F190082494F /* FinanzasAppTests */,
+				6ECA9EC62EE77F190082494F /* FinanzasAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6ECA9EAE2EE77F160082494F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ECA9EBB2EE77F190082494F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ECA9EC52EE77F190082494F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6ECA9EAC2EE77F160082494F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6ECA9EE12EE7B2490082494F /* User.swift in Sources */,
+				6ECA9EF32EE7E4F40082494F /* Dashboard.swift in Sources */,
+				6ECA9EDF2EE77FBA0082494F /* Api.swift in Sources */,
+				6ECA9EF12EE7CCEE0082494F /* Login.swift in Sources */,
+				6E217FE12EE8A91C00532462 /* CategoriaListView.swift in Sources */,
+				6E217FDF2EE8A8DB00532462 /* CategoriaFormView.swift in Sources */,
+				6ECA9EE52EE7B2EE0082494F /* Transaccion.swift in Sources */,
+				6ECA9EF72EE7EEED0082494F /* DashboardView.swift in Sources */,
+				6ECA9EEB2EE7B49A0082494F /* Consejo.swift in Sources */,
+				6E5E7C6D2EE86A6200D4DC1F /* TransaccionesListView.swift in Sources */,
+				6E217FE32EE8C2DA00532462 /* ConsejosView.swift in Sources */,
+				6ECA9EEF2EE7CAF10082494F /* Auth.swift in Sources */,
+				6E217FDB2EE8A86400532462 /* Categorias.swift in Sources */,
+				6E5E7C712EE8727D00D4DC1F /* TransaccionesFormView.swift in Sources */,
+				6ECA9EE72EE7B3700082494F /* Configuracion.swift in Sources */,
+				6E5E7C6F2EE8720400D4DC1F /* Transacciones.swift in Sources */,
+				6ECA9EE32EE7B2A80082494F /* Categoria.swift in Sources */,
+				6ECA9EED2EE7B7E10082494F /* Client.swift in Sources */,
+				6ECA9EE92EE7B3A80082494F /* Resumen.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ECA9EB92EE77F190082494F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ECA9EC32EE77F190082494F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6ECA9EBF2EE77F190082494F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6ECA9EAF2EE77F160082494F /* FinanzasApp */;
+			targetProxy = 6ECA9EBE2EE77F190082494F /* PBXContainerItemProxy */;
+		};
+		6ECA9EC92EE77F190082494F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6ECA9EAF2EE77F160082494F /* FinanzasApp */;
+			targetProxy = 6ECA9EC82EE77F190082494F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6ECA9ECF2EE77F190082494F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6ECA9ED02EE77F190082494F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6ECA9ED22EE77F190082494F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lizbeth.itses.FinanzasApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6ECA9ED32EE77F190082494F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lizbeth.itses.FinanzasApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6ECA9ED52EE77F190082494F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lizbeth.itses.FinanzasAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinanzasApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FinanzasApp";
+			};
+			name = Debug;
+		};
+		6ECA9ED62EE77F190082494F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lizbeth.itses.FinanzasAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinanzasApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FinanzasApp";
+			};
+			name = Release;
+		};
+		6ECA9ED82EE77F190082494F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lizbeth.itses.FinanzasAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FinanzasApp;
+			};
+			name = Debug;
+		};
+		6ECA9ED92EE77F190082494F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lizbeth.itses.FinanzasAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FinanzasApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6ECA9EAB2EE77F160082494F /* Build configuration list for PBXProject "FinanzasApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ECA9ECF2EE77F190082494F /* Debug */,
+				6ECA9ED02EE77F190082494F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6ECA9ED12EE77F190082494F /* Build configuration list for PBXNativeTarget "FinanzasApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ECA9ED22EE77F190082494F /* Debug */,
+				6ECA9ED32EE77F190082494F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6ECA9ED42EE77F190082494F /* Build configuration list for PBXNativeTarget "FinanzasAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ECA9ED52EE77F190082494F /* Debug */,
+				6ECA9ED62EE77F190082494F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6ECA9ED72EE77F190082494F /* Build configuration list for PBXNativeTarget "FinanzasAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ECA9ED82EE77F190082494F /* Debug */,
+				6ECA9ED92EE77F190082494F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6ECA9EA82EE77F160082494F /* Project object */;
+}
